@@ -1,6 +1,0 @@
-- [Home](./Home.md)
-- Launchers
-    - [GOG Galaxy](./Launchers/GOG%20Galaxy.md)
-    - [Epic Games Store](./Launchers/Epic%20Games%20Store.md)
-    - [Origin](./Launchers/Origin.md)
-    - [EA Desktop](./Launchers/EA%20Desktop.md)
