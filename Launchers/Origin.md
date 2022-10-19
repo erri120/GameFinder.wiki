@@ -12,3 +12,5 @@ You can parse this query string and look for the following values:
 - `dipInstallPath`
 
 If you use a key-value collection make sure that key lookup is case-insensitive and allows for duplicate keys. For whatever reason, some Origin manifests contain a `dipInstallPath` **and** `dipinstallpath` value.
+
+Some manifests will have no install path, these are likely DLCs or Addons. Some manifests will also have an Id that ends with `@steam`, these games have been installed through Steam but still launch Origin.
