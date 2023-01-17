@@ -58,8 +58,7 @@ The manifest files have the `.item` extension and contain a single JSON object:
 
 **Other Implementations**
 
-- [ModOrganizer2](https://github.com/ModOrganizer2/modorganizer-basic_games/blob/master/gog_utils.py)
-- [Playnite](https://github.com/JosefNemec/PlayniteExtensions/tree/master/source/Libraries/GogLibrary)
+- [Playnite](https://github.com/JosefNemec/PlayniteExtensions/tree/master/source/Libraries/EpicLibrary)
 - [Vortex](https://github.com/Nexus-Mods/vortex-api/issues/33)
 - [HeoricGamesLauncher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/tree/main/src/backend/legendary)
 - [HeroicBashLauncher](https://github.com/redromnon/HeroicBashLauncher/blob/main/func/listinstalled.py)
