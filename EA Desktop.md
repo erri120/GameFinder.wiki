@@ -12,7 +12,7 @@ Here is a simple [Hexdump](https://gchq.github.io/CyberChef/#recipe=To_Hexdump(1
 
 ![Hexdump of the first 240 bytes](./assets/EA_Encryption_Hexdump.png)
 
-As you can see, the input contains some hash at the beginning and then an encrypted section. As a side note: the [Shannon Entropy](https://gchq.github.io/CyberChef/#recipe=Drop_bytes(0,64,false)Entropy('Shannon%20scale')) is a good measure to identify if something the input is structured or unstructured:
+As you can see, the input contains some hash at the beginning and then an encrypted section. As a side note: the [Shannon Entropy](https://gchq.github.io/CyberChef/#recipe=Drop_bytes(0,64,false)Entropy('Shannon%20scale')) is a good measure to identify if the input is structured or unstructured:
 
 ![Visualization of the Shannon Scale on the input](./assets/EA_Encryption_Shannon_Entropy.png)
 
