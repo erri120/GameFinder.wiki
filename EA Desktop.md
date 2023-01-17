@@ -8,9 +8,9 @@
 
 Let's start by talking about the encrypted file itself. It is located at `C:\ProgramData\EA Desktop\530c11479fe252fc5aabc24935b9776d4900eb3ba58fdc271e0d6229413ad40e\IS` and you can grab my encrypted file from [GitHub](https://github.com/erri120/GameFinder/blob/6199b82c488760879c570efdd1b2ed7cde28de16/tests/GameFinder.StoreHandlers.EADesktop.Tests/files/IS_erri120.encrypted). I will be using [CyberChef](https://gchq.github.io/CyberChef/) to walk you through everything.
 
-Here is a simple [Hexdump](https://gchq.github.io/CyberChef/#recipe=To_Hexdump(16,true,false,false)) of the first 224 bytes:
+Here is a simple [Hexdump](https://gchq.github.io/CyberChef/#recipe=To_Hexdump(16,true,false,false)) of the first 240 bytes:
 
-![Hexdump of the first 224 bytes](./assets/EA_Encryption_Hexdump.png)
+![Hexdump of the first 240 bytes](./assets/EA_Encryption_Hexdump.png)
 
 As you can see, the input contains some hash at the beginning and then an encrypted section. As a side note: the [Shannon Entropy](https://gchq.github.io/CyberChef/#recipe=Drop_bytes(0,64,false)Entropy('Shannon%20scale')) is a good measure to identify if something the input is structured or unstructured:
 
