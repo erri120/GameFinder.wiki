@@ -1,9 +1,9 @@
-# What is this wiki?
+# GameFinder Wiki
 
-This wiki contains information about each launcher and how you can find the installed games.
+This wiki contains detailed information about each launcher. You can use the information presented to implement your own game finder logic.
 
-- [Steam](./Launchers/Steam.md)
-- [GOG Galaxy](./Launchers/GOG%20Galaxy.md)
-- [Epic Games Store](./Launchers/Epic%20Games%20Store.md)
-- [Origin](./Launchers/Origin.md)
-- [EA Desktop](./Launchers/EA%20Desktop.md)
+- [Steam](https://github.com/erri120/GameFinder/wiki/Steam)
+- [GOG Galaxy](https://github.com/erri120/GameFinder/wiki/GOG-Galaxy)
+- [Epic Games Store](https://github.com/erri120/GameFinder/wiki/Epic-Games-Store)
+- [Origin](https://github.com/erri120/GameFinder/wiki/Origin)
+- [EA Desktop](https://github.com/erri120/GameFinder/wiki/EA-Desktop)
