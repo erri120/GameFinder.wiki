@@ -11,3 +11,5 @@ Note that the Windows registry is case-insensitive, and you should be mindful of
 - [ModOrganizer2](https://github.com/ModOrganizer2/modorganizer-basic_games/blob/master/gog_utils.py)
 - [Playnite](https://github.com/JosefNemec/PlayniteExtensions/tree/master/source/Libraries/GogLibrary)
 - [Vortex](https://github.com/Nexus-Mods/vortex-api/issues/33)
+- [HeroicGamesLauncher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/tree/main/src/backend/gog)
+- [HeroicBashLauncher](https://github.com/redromnon/HeroicBashLauncher/blob/main/func/listinstalled.py)
