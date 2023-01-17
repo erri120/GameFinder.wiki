@@ -1,5 +1,3 @@
-# GameFinder Wiki
-
 This wiki contains detailed information about each launcher. You can use the information presented to implement your own game finder logic.
 
 - [Steam](https://github.com/erri120/GameFinder/wiki/Steam)
