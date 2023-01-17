@@ -83,7 +83,7 @@ sb.Append(';');
 var hardwareInfoString = sb.ToString();
 ```
 
-Since the Key is derived from hardware information, if you change your CPU, GPU, Motherboard or your `C:\` drive, the key will be different, and you can't decrypt the file anymore.
+Since the Key is derived from hardware information, the key will be different, if you change your CPU, GPU, Motherboard or your `C:\` drive, and you can't decrypt the file anymore.
 
 ### Decrypted File
 
