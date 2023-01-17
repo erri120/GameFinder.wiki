@@ -6,7 +6,7 @@ Every sub-key under the key `HKEY_LOCAL_MACHINE\Software\GOG.com\Games` is a gam
 
 Note that the Windows registry is case-insensitive, and you should be mindful of the differences between the 32-bit and 64-bit [registry views](https://learn.microsoft.com/en-us/windows/win32/winprog64/accessing-an-alternate-registry-view). **Do not** use `WOW6432Node` in the key, instead use the correct registry view and let Windows do the work.
 
-### Other Implementations
+**Other Implementations**
 
 - [ModOrganizer2](https://github.com/ModOrganizer2/modorganizer-basic_games/blob/master/gog_utils.py)
 - [Playnite](https://github.com/JosefNemec/PlayniteExtensions/tree/master/source/Libraries/GogLibrary)
