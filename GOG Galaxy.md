@@ -1,6 +1,6 @@
 GOG Galaxy uses the Windows registry to store all information:
 
-![Screenshot of the Windows Registry Editor](./assets/GOG-Registry.png)
+![Screenshot of the Windows Registry Editor](./assets/GOG_RegistryEditor.png)
 
 Every sub-key under the key `HKEY_LOCAL_MACHINE\Software\GOG.com\Games` is a game. The name of each sub-key is the ID of the game, but you can also extract the ID from one of the values.
 
