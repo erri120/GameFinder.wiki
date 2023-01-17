@@ -292,6 +292,8 @@ Once you have decrypted the file, you will find that it's just JSON:
 }
 ```
 
+**Note:** Looking at some other decrypted files, I think they contain every single item you own. This includes DLCs and Add-ons, as well as games that are not installed.
+
 ## Alternatives
 
 If you don't want to decrypt the file, there are alternatives:
