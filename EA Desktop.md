@@ -28,7 +28,7 @@ The input is encrypted using [AES](https://www.nist.gov/publications/advanced-en
 graph TD
     allUsersGenericId & IS --> allUsersGenericIdIS[allUsersGenericId + IS]
     hardwareInfo[Hardware Information] --> |SHA1| hardwareInfoHash[Hardware Info Hash]
-    allUsersGenericIdIS & hardwareInfoHash --> combine[allUsersGenericIdIS + Hardware Info Hash] --> |SHA3 256| KEY
+    allUsersGenericIdIS & hardwareInfoHash --> combine[allUsersGenericId + IS + Hardware Info Hash] --> |SHA3 256| KEY
     allUsersGenericIdIS --> |SHA3 256| IV
 ```
 
