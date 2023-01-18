@@ -56,7 +56,7 @@ If you want to try this out yourself, you can get the WMI values by using the [`
 wmic PATH Win32_BaseBoard get Manufacturer
 ```
 
-All values are then joined together with `;` as a separator into one long string and then hashed using SHA3 256:
+All values are then joined together with `;` as a separator into one long string and then hashed using SHA1:
 
 ```csharp
 var sb = new StringBuilder();
@@ -81,6 +81,14 @@ sb.Append(processorName);
 sb.Append(';');
 
 var hardwareInfoString = sb.ToString();
+```
+
+The final key is then the SHA3 256 hash of the combination of `allUsersGenericId` + `IS` + the SHA1 hardware info hash ([CyberChef](https://gchq.github.io/CyberChef/#recipe=SHA3('256')&input=YWxsVXNlcnNHZW5lcmljSWRJU2EyYTBhZDI1YWEzNTU2YzAzNWIzNGVhNjM4NjM3OTRlNTRhZDViNTM)):
+
+```
+SHA1(hardwareInfo) = "a2a0ad25aa3556c035b34ea63863794e54ad5b53"
+
+SHA3_256("allUsersGenericId" + "IS" + "a2a0ad25aa3556c035b34ea63863794e54ad5b53") = 01b42f0e7e3b32e7c4251bc38fa2ae2edb8dc26498e5b73e2a92ac9e8ffcb4f4
 ```
 
 Since the Key is derived from hardware information, the key will be different, if you change your CPU, GPU, Motherboard or your `C:\` drive, and you can't decrypt the file anymore.
