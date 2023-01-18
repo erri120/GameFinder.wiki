@@ -83,6 +83,12 @@ sb.Append(';');
 var hardwareInfoString = sb.ToString();
 ```
 
+As an example, this is my output ([CyberChef](https://gchq.github.io/CyberChef/#recipe=SHA1(80)&input=QVNSb2NrOyAgICAgICAgICAgICAgICAgICAgICA7QW1lcmljYW4gTWVnYXRyZW5kcyBJbmMuO1RvIEJlIEZpbGxlZCBCeSBPLkUuTS47N0NCNzQzM0U7UENJXFZFTl8xMERFJkRFVl8yNDg2JlNVQlNZU18xNDdBMTBERSZSRVZfQTFcNCYyMjgzRjYyNSYwJjAwMTk7QXV0aGVudGljQU1EOzE3OEJGQkZGMDBBMjBGMTA7QU1EIFJ5emVuIDcgNTgwMFggOC1Db3JlIFByb2Nlc3NvciAgICAgICAgICAgICA7)):
+
+```txt
+ASRock;                      ;American Megatrends Inc.;To Be Filled By O.E.M.;7CB7433E;PCI\VEN_10DE&DEV_2486&SUBSYS_147A10DE&REV_A1\4&2283F625&0&0019;AuthenticAMD;178BFBFF00A20F10;AMD Ryzen 7 5800X 8-Core Processor             ;
+```
+
 The final key is then the SHA3 256 hash of the combination of `allUsersGenericId` + `IS` + the SHA1 hardware info hash ([CyberChef](https://gchq.github.io/CyberChef/#recipe=SHA3('256')&input=YWxsVXNlcnNHZW5lcmljSWRJU2EyYTBhZDI1YWEzNTU2YzAzNWIzNGVhNjM4NjM3OTRlNTRhZDViNTM)):
 
 ```
